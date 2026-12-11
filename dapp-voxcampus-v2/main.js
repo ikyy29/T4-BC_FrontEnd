@@ -106,7 +106,7 @@ async function muatData() {
     $("totalSelesai").textContent = semuaLaporan.filter((l) => l.status === 2).length;
 
     const isAdmin = akun && akun.toLowerCase() === adminAddr.toLowerCase();
-    $("peran").textContent = !akun ? "Pengunjung (baca saja)" : isAdmin ? "Admin (Rektorat)" : "Mahasiswa / Pelapor";
+    $("peran").textContent = !akun ? "Pengunjung (baca saja)" : isAdmin ? "Admin" : "Mahasiswa / Pelapor";
     $("panelAdmin").hidden = !isAdmin;
 
     renderPapan();

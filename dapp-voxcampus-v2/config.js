@@ -1,6 +1,6 @@
 // Ganti dengan alamat hasil deploy VoxCampus di Sepolia (bukan alamat wallet,
 // bukan alamat dari Remix VM). Contoh bentuk: "0x" + 40 digit heksadesimal.
-export const CONTRACT_ADDRESS = "0x1d305eFc3791cFe5BCd4fD2A222bC63bB67e3fDb";
+export const CONTRACT_ADDRESS = "0x09aa1D4BB0acf20Ac44BD4838a8Cf942D673b858";
 
 export const SEPOLIA_CHAIN_ID = 11155111n;
 

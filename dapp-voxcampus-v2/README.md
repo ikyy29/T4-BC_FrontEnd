@@ -17,6 +17,12 @@ npm run dev
 
 5. Buka alamat yang tampil di terminal (biasanya http://localhost:5173/). Jangan membuka `index.html` langsung (`file://`).
 
+## Tampilan
+
+Tampilan ala web: navbar, hero, ringkasan, form, papan, dan panel admin, dengan palet biru lembut dan aksen persik.
+Tombol bulan/matahari di navbar mengganti **mode terang / gelap** (pilihan diingat di browser; bawaan mengikuti pengaturan perangkat).
+Berkas tampilan: `index.html`, `style.css`, `theme.js`. Logika (`main.js`, `config.js`, `VoxCampus.sol`) tidak berubah.
+
 ## Peran
 
 | Peran | Akses |
